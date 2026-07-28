@@ -1,5 +1,3 @@
-# CodeAlpha_DataAnalytics
-
 # E-Commerce Sales Data Analysis using Exploratory Data Analysis (EDA)
 
 ## Overview
